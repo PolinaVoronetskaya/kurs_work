@@ -1,0 +1,6 @@
+/.idea
+/build
+/docs
+*.pdf
+*.docx
+.DS_Store
