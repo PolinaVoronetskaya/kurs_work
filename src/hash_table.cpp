@@ -96,7 +96,7 @@ bool HashTable::remove(const std::string& regNumber) {
         if (s.state == State::EMPTY)
             return false;
         if (s.state == State::OCCUPIED && s.data.regNumber == regNumber) {
-            s.state = State::DELETED;  // надгробие, цепочку проб не рвём
+            s.state = State::DELETED;  // цепочку проб не рвём
             s.data  = Patient{};
             --count_;
             return true;
